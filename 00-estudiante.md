@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:** Stelter Vanesa Soledad
+- **Tecnicatura:** Internacional y Despacho Aduanero 
+- **Cohorte / turno:** Intensivo
+- **Fecha:** 19/12/26
