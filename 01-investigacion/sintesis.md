@@ -1,4 +1,4 @@
-# Síntesis (NotebookLM) ([https://notebook.google.com/notebook/8134ad15-efc2-4e0f-a34d-db74867d8f22/preview0]
+# Síntesis (NotebookLM) ([https://notebook.google.com/notebook/8134ad15-efc2-4e0f-a34d-db74867d8f22/preview]) 
 
 **Pregunta de tu consigna:** la pregunta de tu módulo (figura en tu consigna de la carpeta `consignas/`).
 
